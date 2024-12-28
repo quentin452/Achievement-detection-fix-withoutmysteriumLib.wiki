@@ -1,0 +1,1 @@
+Fix cascading worldgens by removing mysteriumlib : see [this](https://github.com/quentin452/privates-minecraft-modpack/issues/938)
